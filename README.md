@@ -1,6 +1,6 @@
 # Ihsan Hamizan
 [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=エンジニア;Software+Engineer)](https://git.io/typing-svg)
-![Static Badge](https://img.shields.io/badge/Computer%20Science?style=social)
+![Computer Science](https://img.shields.io/badge/Computer_Science-18181B?style=for-the-badge)
 
 
 ## Skills (スキル)
