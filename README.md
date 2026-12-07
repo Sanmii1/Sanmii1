@@ -1,4 +1,4 @@
-# Ihsan Hamizan (いさん　はみざん)
+# Ihsan Hamizan (いさんはみざん)
 [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=エンジニア;Software+Engineer)](https://git.io/typing-svg) <br>
 ![AI Engineer](https://img.shields.io/badge/AI_Engineer-Basic-E2E8F0?style=flat&labelColor=334155&color=64748B)
 ![Web Developer](https://img.shields.io/badge/Web_Developer-Advanced-E2E8F0?style=flat&labelColor=334155&color=15803D)
