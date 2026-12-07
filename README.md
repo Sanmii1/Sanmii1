@@ -5,6 +5,7 @@
 ![Game Developer](https://img.shields.io/badge/Game_Developer-18181B?style=for-the-badge)
 ![Math](https://img.shields.io/badge/Math-18181B?style=for-the-badge)
 ![Cyber Security](https://img.shields.io/badge/Cyber_Security-18181B?style=for-the-badge)
+![Network Engineer](https://img.shields.io/badge/Network_Engineer-18181B?style=for-the-badge)
 
 ## Skills (スキル)
 [![My Skills](https://skillicons.dev/icons?i=bootstrap,godot,java,js,jquery,linux,md,mongodb,mysql,php,postgres,py,r,spring,supabase,sklearn,tailwind,ubuntu,git,github,figma&theme=light)](https://skillicons.dev)
