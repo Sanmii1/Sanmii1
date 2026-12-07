@@ -1,5 +1,5 @@
 # Ihsan Hamizan
-Software Engineer student at IPB University
+Software Engineer student at IPB University <br>
 [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=エンジニア;Software+Engineer)](https://git.io/typing-svg)
 
 ## Skills (スキル)
