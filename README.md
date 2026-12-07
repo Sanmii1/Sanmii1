@@ -1,5 +1,5 @@
 # Ihsan Hamizan
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=エンジニア;Software+Engineer)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=エンジニア;Software+Engineer)](https://git.io/typing-svg) <br>
 ![AI Engineer](https://img.shields.io/badge/AI_Engineer-18181B?style=for-the-badge)
 ![Web Developer](https://img.shields.io/badge/Web_Developer-18181B?style=for-the-badge)
 ![Game Developer](https://img.shields.io/badge/Game_Developer-18181B?style=for-the-badge)
